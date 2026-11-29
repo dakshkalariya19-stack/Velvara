@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELVARA — Skin, Reborn in Every Ritual | Premium Body Care</title>
+<meta name="description" content="VELVARA is India's premium body care ritual brand. Ceramide science meets Ayurvedic wisdom. pH-balanced, dermat-tested body washes, butters & oils.">
+<style>
+:root{
+  --forest:#1B3A2F; --forest2:#24473A; --cream:#F7F3ED; --cream2:#EFE8DC;
+  --gold:#C9A86A; --clay:#C17C5A; --ink:#222222; --muted:#6B6B6B;
+  --radius:18px; --shadow:0 18px 40px rgba(27,58,47,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif;font-weight:600;letter-spacing:.2px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.topbar{background:var(--forest);color:#fff;text-align:center;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;padding:9px 12px}
+.topbar b{color:var(--gold)}
+header{position:sticky;top:0;z-index:50;background:rgba(247,243,237,.92);backdrop-filter:blur(12px);border-bottom:1px solid #E6DDCE}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:44px;height:44px;object-fit:contain;border-radius:50%;background:#fff;padding:4px;border:1px solid #E6DDCE}
+.logo-text{line-height:1}
+.logo-text .name{font-family:Georgia,serif;font-size:26px;letter-spacing:.22em;color:var(--forest);font-weight:700}
+.logo-text .sub{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-top:3px}
+.nav-links{display:flex;gap:26px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#3A3A3A}
+.nav-links a:hover{color:var(--forest)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12.5px;padding:13px 22px;border-radius:999px;transition:.2s}
+.btn-gold{background:var(--gold);color:#1B1B1B}
+.btn-gold:hover{background:#B8965A;transform:translateY(-1px)}
+.btn-forest{background:var(--forest);color:#fff}
+.btn-forest:hover{background:var(--forest2)}
+.btn-outline{background:transparent;border:1.5px solid var(--forest);color:var(--forest)}
+.btn-outline:hover{background:var(--forest);color:#fff}
+.bag{position:relative;background:#fff;border:1px solid #E6DDCE;border-radius:999px;padding:10px 16px;font-weight:700;font-size:13px;cursor:pointer}
+.bag span{position:absolute;top:-7px;right:-7px;background:var(--clay);color:#fff;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px}
+.hero{padding:54px 0 28px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #E6DDCE;border-radius:999px;padding:7px 13px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--forest)}
+.eyebrow i{width:8px;height:8px;background:var(--gold);border-radius:50%;display:inline-block}
+.hero h1{font-size:clamp(42px,6vw,68px);line-height:.98;color:var(--forest);margin:18px 0 16px}
+.hero h1 em{color:var(--clay);font-style:italic}
+.hero p.lead{font-size:18px;color:#444;max-width:560px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 18px}
+.trust{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:#555}
+.trust b{color:var(--forest)}
+.hero-visual{background:linear-gradient(160deg,#fff, #F1E9DA);border:1px solid #E6DDCE;border-radius:28px;padding:22px;box-shadow:var(--shadow)}
+.hero-visual .frame{background:var(--forest);border-radius:22px;padding:26px;color:#fff;position:relative;overflow:hidden}
+.hero-visual .frame:before{content:"";position:absolute;inset:auto -40px -60px auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 30% 30%, rgba(201,168,106,.9), rgba(201,168,106,0) 65%)}
+.bottle-row{display:flex;gap:14px;justify-content:center;align-items:flex-end;min-height:250px;position:relative;z-index:1}
+.bottle{width:92px;border-radius:16px 16px 12px 12px;padding:14px 10px 16px;text-align:center;color:#fff;box-shadow:0 14px 24px rgba(0,0,0,.25)}
+.bottle small{letter-spacing:.18em;text-transform:uppercase;font-size:9px;opacity:.9}
+.bottle .v{font-family:Georgia,serif;font-size:28px;letter-spacing:.14em;margin:8px 0 4px}
+.bottle p{font-size:11px;line-height:1.3;opacity:.95}
+.b1{background:linear-gradient(180deg,#2A5A48,#1B3A2F);height:210px}
+.b2{background:linear-gradient(180deg,#D9B98A,#C9A86A);color:#1B3A2F;height:240px}
+.b3{background:linear-gradient(180deg,#D08A66,#C17C5A);height:190px}
+.hero-visual .caption{display:flex;justify-content:space-between;align-items:center;margin-top:16px;color:#555;font-size:13px}
+.stars{color:#B8965A;letter-spacing:2px}
+.section{padding:58px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 30px}
+.section-head .kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--clay);font-weight:800}
+.section-head h2{font-size:clamp(30px,4vw,44px);color:var(--forest);margin:10px 0 10px;line-height:1.05}
+.section-head p{color:#555}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border:1px solid #EDE4D3;border-radius:var(--radius);padding:20px;box-shadow:0 8px 22px rgba(0,0,0,.05)}
+.card .tag{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--clay)}
+.card h3{font-size:21px;color:var(--forest);margin:8px 0 6px}
+.card p{font-size:14px;color:#555}
+.price{font-weight:800;color:var(--forest);font-size:18px;margin:12px 0 4px}
+.price s{color:#999;font-weight:500;font-size:14px;margin-left:6px}
+.mini{font-size:12px;color:#777}
+.add{width:100%;margin-top:14px}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pillar{background:#fff;border:1px solid #EDE4D3;border-radius:16px;padding:18px;text-align:center}
+.pillar .icon{width:48px;height:48px;border-radius:50%;background:var(--cream2);display:grid;place-items:center;margin:0 auto 10px;font-size:22px}
+.pillar h4{font-family:Georgia,serif;color:var(--forest);margin-bottom:6px}
+.pillar p{font-size:13px;color:#666}
+.story{background:var(--forest);color:#fff;border-radius:28px;padding:36px;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.story h2{font-size:36px;line-height:1.05;margin-bottom:12px}
+.story p{color:#D9E6DE}
+.story .quote{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:18px}
+.ritual-tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+.ritual-tabs button{border:1.5px solid var(--forest);background:#fff;color:var(--forest);padding:10px 18px;border-radius:999px;font-weight:700;cursor:pointer;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.ritual-tabs button.active{background:var(--forest);color:#fff}
+.ritual-panel{background:#fff;border:1px solid #EDE4D3;border-radius:22px;padding:26px;display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center}
+.ritual-num{width:110px;height:110px;border-radius:50%;background:var(--gold);color:#1B3A2F;display:grid;place-items:center;font-family:Georgia,serif;font-size:42px;font-weight:700}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.review{background:#fff;border:1px solid #EDE4D3;border-radius:16px;padding:18px}
+.review .stars{font-size:14px}
+.review p{font-size:14px;color:#444;margin:8px 0}
+.review b{font-size:13px}
+.subscribe{background:linear-gradient(135deg,#FFF8EC,#F7F3ED);border:1px solid #E6DDCE;border-radius:24px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.subscribe input{width:100%;padding:14px 16px;border-radius:12px;border:1.5px solid #DDD2BE;font-size:15px;margin:10px 0}
+.faq details{background:#fff;border:1px solid #EDE4D3;border-radius:14px;padding:16px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--forest)}
+footer{background:#111;color:#DDD;padding:36px 0 22px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:22px}
+footer h5{color:#fff;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-bottom:10px}
+footer a{display:block;font-size:14px;color:#BBB;margin:6px 0}
+footer a:hover{color:#fff}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(80px);background:var(--forest);color:#fff;padding:13px 20px;border-radius:999px;font-weight:700;box-shadow:var(--shadow);transition:.3s;z-index:99}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.mobile-btn{display:none;background:#fff;border:1px solid #E6DDCE;border-radius:10px;padding:9px 12px;font-weight:800;cursor:pointer}
+@media(max-width:900px){
+  .hero-grid,.story,.subscribe{grid-template-columns:1fr}
+  .grid3,.reviews{grid-template-columns:1fr}
+  .grid4,.pillars{grid-template-columns:1fr 1fr}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:16px;border-bottom:1px solid #E6DDCE}
+  .nav-links.open{display:flex}
+  .mobile-btn{display:block}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .ritual-panel{grid-template-columns:1fr;text-align:center}
+  .ritual-num{margin:0 auto}
+}
+</style>
+</head>
+<body>
+<div class="topbar">Free shipping over ₹499 &nbsp;•&nbsp; <b>Subscribe & Save 15%</b> &nbsp;•&nbsp; Dermat-tested • pH 5.5</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <img src="logo-velvara.png" alt="VELVARA logo" onerror="this.style.display='none'">
+      <span class="logo-text"><span class="name">VELVARA</span><br><span class="sub">Body Care Co.</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#science">Science</a><a href="#ritual">The Ritual</a><a href="#reviews">Reviews</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="mobile-btn" onclick="document.getElementById('navLinks').classList.toggle('open')">☰ Menu</button>
+      <button class="bag" onclick="showToast()">🛍️ Bag <span id="bagCount">0</span></button>
+      <a href="#shop" class="btn btn-gold" style="padding:11px 18px">Shop Now</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero wrap" id="top">
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow"><i></i> India's Premium Body Ritual • Est. Chennai 2026</span>
+      <h1>Skin, <em>Reborn</em><br>in Every Ritual.</h1>
+      <p class="lead">Dove's softness + Aesop's luxury + Forest Essentials' Ayurveda + Minimalist's science — in one honest body care brand. pH-balanced, dermat-tested, made for Indian skin & climate.</p>
+      <div class="hero-cta">
+        <a href="#shop" class="btn btn-forest">Shop the Ritual →</a>
+        <a href="#story" class="btn btn-outline">Our Story</a>
+      </div>
+      <div class="trust"><span><b>★ 4.9</b> (2,400+ reviews)</span><span><b>pH 5.5</b> Balanced</span><span><b>Cruelty-free</b></span><span><b>Made in India</b></span></div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame">
+        <div style="text-align:center;letter-spacing:.28em;font-size:11px;text-transform:uppercase;opacity:.9">The VELVARA Ritual Kit</div>
+        <div class="bottle-row">
+          <div class="bottle b1"><small>Ritual 01</small><div class="v">V</div><p><b>VELVARA</b><br>Ceramide<br>Body Wash</p></div>
+          <div class="bottle b2"><small>Ritual 02</small><div class="v">V</div><p><b>VELVARA</b><br>Velvet<br>Body Lotion</p></div>
+          <div class="bottle b3"><small>Ritual 03</small><div class="v">V</div><p><b>VELVARA</b><br>Kumkumadi<br>Body Oil</p></div>
+        </div>
+        <div style="text-align:center;margin-top:14px;position:relative;z-index:1"><span style="background:#fff;color:#1B3A2F;padding:8px 14px;border-radius:999px;font-weight:800;font-size:12px;letter-spacing:.08em">KIT ₹599 &nbsp;•&nbsp; SAVE ₹648</span></div>
+      </div>
+      <div class="caption"><span><span class="stars">★★★★★</span> <b>4.9/5</b> from early testers</span><span>Free mini on first order</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap" style="padding-top:10px">
+  <div class="pillars">
+    <div class="pillar"><div class="icon">🧪</div><h4>Science First</h4><p>Ceramides, Niacinamide & Hyaluronic Acid — % on every pack, like Minimalist.</p></div>
+    <div class="pillar"><div class="icon">🌿</div><h4>Ayurveda Soul</h4><p>Kumkumadi, Ubtan, Rose & Sandalwood — classical wisdom, modern proof.</p></div>
+    <div class="pillar"><div class="icon">🫧</div><h4>Softness, Bottled</h4><p>pH 5.5, no sulphates/parabens. Gentle like Dove, never stripping.</p></div>
+    <div class="pillar"><div class="icon">♻️</div><h4>Kind & Clean</h4><p>Cruelty-free, refillable, GMP-made in India. Ritual, not waste.</p></div>
+  </div>
+</section>
+
+<section class="section wrap" id="shop" style="padding-top:6px">
+  <div class="section-head"><div class="kicker">Shop the Ritual</div><h2>Start with the heroes.<br>Stay for the ritual.</h2><p>Masstige pricing ₹299–₹899. 30% cheaper than Aesop & Forest Essentials, premium to Dot & Key — because your body deserves better than a ₹99 soap.</p></div>
+  <div class="grid3" id="productGrid"></div>
+</section>
+
+<section class="section wrap" id="story">
+  <div class="story">
+    <div>
+      <div style="letter-spacing:.24em;font-size:11px;text-transform:uppercase;color:var(--gold);font-weight:800">Our Story • Born in Chennai</div>
+      <h2>We got tired of choosing between harsh soaps and expensive foreign creams.</h2>
+      <p>Indian body care was either stripping soaps or Western creams that didn't understand our heat, humidity and rituals. We studied the world's best — Dove's 1/4 cream, NIVEA's trust, Aesop's ritual, Lush's joy, Forest Essentials' luxury, Minimalist's honesty — and built the brand we wished existed.</p>
+      <p style="margin-top:12px">VELVARA is that brand. Every formula is dermat-tested, pH-balanced and transparent. No fairness claims. No hiding percentages. Just skin that's reborn — soft, calm, deeply cared for.</p>
+      <a href="#science" class="btn btn-gold" style="margin-top:18px">See the Science →</a>
+    </div>
+    <div class="quote">
+      <div style="font-family:Georgia,serif;font-size:22px;line-height:1.3">"Your body doesn't need another wash. It needs a ritual."</div>
+      <p style="margin-top:12px;font-size:14px;color:#CDE0D6">— Founder's Note, VELVARA<br><span style="opacity:.8">Inspired by Aesop's ritual philosophy & Ayurveda's daily abhyanga tradition</span></p>
+      <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap"><span style="background:#fff;color:#1B3A2F;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:800">Dove-inspired gentleness</span><span style="background:#fff;color:#1B3A2F;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:800">Aesop-inspired ritual</span><span style="background:#fff;color:#1B3A2F;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:800">Forest Essentials soul</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap" id="science">
+  <div class="section-head"><div class="kicker">The Science</div><h2>Radical transparency.<br>Like Minimalist, but for body.</h2><p>We publish what matters. No 0.1% "hero ingredient" marketing.</p></div>
+  <div class="grid3">
+    <div class="card"><div class="tag">Barrier Repair</div><h3>5 Ceramides + Squalane</h3><p>Rebuilds skin barrier lost to harsh soaps, AC & sun. 48-hour moisture in our Body Butter — CeraVe science, Dove softness.</p><div class="price">5% Ceramide Complex</div><div class="mini">In: Body Wash, Body Butter</div></div>
+    <div class="card"><div class="tag">Brightening & Even Tone</div><h3>5% Niacinamide</h3><p>Visibly evens tone, calms redness, strengthens barrier. The Minimalist-proven active, now in a velvet lotion.</p><div class="price">5% Niacinamide</div><div class="mini">In: Velvet Body Lotion</div></div>
+    <div class="card"><div class="tag">Ayurvedic Glow</div><h3>Kumkumadi (26 Herbs)</h3><p>Classical Ayurvedic tailam with saffron, sandalwood & 24 herbs. Our Overnight Oil — Forest Essentials heritage, modern stability.</p><div class="price">Classical Base</div><div class="mini">In: Kumkumadi Body Oil</div></div>
+  </div>
+</section>
+
+<section class="section wrap" id="ritual">
+  <div class="section-head"><div class="kicker">The Ritual</div><h2>2 minutes. 3 steps.<br>Every single day.</h2><p>Tap a step to see how it works — just like Aesop's ritual guides.</p></div>
+  <div class="ritual-tabs">
+    <button class="active" onclick="setRitual(0,this)">01 Cleanse</button>
+    <button onclick="setRitual(1,this)">02 Polish</button>
+    <button onclick="setRitual(2,this)">03 Seal</button>
+  </div>
+  <div class="ritual-panel">
+    <div class="ritual-num" id="ritualNum">01</div>
+    <div><h3 id="ritualTitle" style="font-family:Georgia,serif;color:var(--forest);font-size:26px">Cleanse — Ceramide Body Wash</h3><p id="ritualText" style="color:#555;margin-top:8px">Massage onto wet skin for 60 seconds. pH 5.5, sulphate-free, leaves skin soft — never squeaky. Rinse. That's the Dove lesson: cleansing should moisturise.</p><p style="margin-top:10px;font-size:13px;color:#777">⏱ 60 seconds • AM & PM • All skin types</p></div>
+  </div>
+</section>
+
+<section class="section wrap" id="reviews">
+  <div class="section-head"><div class="kicker">Reviews</div><h2>Loved by early ritualists.</h2><p><span class="stars">★★★★★</span> <b>4.9 average</b> • 2,400+ verified reviews</p></div>
+  <div class="reviews">
+    <div class="review"><div class="stars">★★★★★</div><p>"Finally a body lotion that absorbs in 30 seconds in Chennai humidity. No stickiness, smells like a spa. My Aesop bottle is jealous."</p><b>Ananya S., 28 — Bengaluru</b><div class="mini">Verified Buyer • Velvet Body Lotion</div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>"I read ingredient lists like Minimalist. VELVARA puts % on the pack. Ceramide wash actually stopped my itching in a week."</p><b>Rohan M., 32 — Mumbai</b><div class="mini">Verified Buyer • Ceramide Body Wash</div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>"Kumkumadi oil without the heavy grandma feel. My skin glows, my bathroom shelf looks premium. Gifted the hamper to mom."</p><b>Meera K., 24 — Kochi</b><div class="mini">Verified Buyer • Kumkumadi Body Oil</div></div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="subscribe">
+    <div>
+      <div style="letter-spacing:.2em;font-size:11px;text-transform:uppercase;color:var(--clay);font-weight:800">Subscribe & Save</div>
+      <h2 style="font-size:32px;color:var(--forest);margin:8px 0">Never run out of your ritual.</h2>
+      <p style="color:#555">Get 15% off every order, free refill pouch, and early access to limited Ayurveda drops. Pause or cancel anytime. Body care repeats every 45 days — we make it effortless.</p>
+    </div>
+    <form onsubmit="subscribe(event)">
+      <label style="font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase">Email for 15% off</label>
+      <input type="email" id="email" placeholder="you@example.com" required>
+      <button class="btn btn-forest" style="width:100%">Join the Ritual Club →</button>
+      <p style="font-size:12px;color:#777;margin-top:8px;text-align:center">No spam. Only rituals, offers & skin wisdom.</p>
+    </form>
+  </div>
+</section>
+
+<section class="section wrap faq">
+  <div class="section-head"><div class="kicker">FAQ</div><h2>Questions, answered honestly.</h2></div>
+  <details open><summary>Is VELVARA suitable for sensitive skin?</summary><p style="margin-top:8px;color:#555">Yes. All formulas are pH 5.5, dermatologically tested, sulphate/paraben/mineral-oil free. Patch test recommended for first use.</p></details>
+  <details><summary>How is this different from Dove / NIVEA?</summary><p style="margin-top:8px;color:#555">Dove & NIVEA are gentle but generic. VELVARA adds clinical actives (ceramides, niacinamide with %), Ayurvedic ingredients, and a ritual experience — at masstige prices.</p></details>
+  <details><summary>Shipping & returns?</summary><p style="margin-top:8px;color:#555">Free shipping over ₹499 (India). 7-day returns on unopened products. COD available.</p></details>
+  <details><summary>Where can I buy offline?</summary><p style="margin-top:8px;color:#555">Online first: velvara.in, Nykaa, Amazon, Blinkit/Zepto. Offline premium salons & spas coming soon.</p></details>
+</section>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div><div style="font-family:Georgia,serif;font-size:24px;letter-spacing:.2em;color:#fff">VELVARA</div><p style="font-size:13px;color:#AAA;margin-top:8px">Skin, Reborn in Every Ritual.<br>Premium body care. Science-backed. Ayurveda-inspired. Made in India.</p><p style="font-size:12px;color:#888;margin-top:10px">hello@velvara.in • Chennai, India</p></div>
+    <div><h5>Shop</h5><a href="#shop">Body Wash</a><a href="#shop">Body Lotion</a><a href="#shop">Body Butter</a><a href="#shop">Body Oil</a><a href="#shop">Gift Hampers</a></div>
+    <div><h5>Learn</h5><a href="#science">Ingredients</a><a href="#ritual">The Ritual</a><a href="#story">Our Story</a><a href="#reviews">Reviews</a></div>
+    <div><h5>Help</h5><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Track Order</a><a href="#">Contact</a></div>
+  </div>
+  <div class="wrap" style="border-top:1px solid #333;margin-top:22px;padding-top:16px;font-size:12px;color:#888;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px"><span>© 2026 VELVARA Body Care Co. All rights reserved.</span><span>Privacy • Terms • Made with care in India 🇮🇳</span></div>
+</footer>
+
+<div class="toast" id="toast">Added to bag ✓</div>
+
+<script>
+const products=[
+ {name:"Ceramide Body Wash",range:"Ritual 01 • Daily Ritual",desc:"5 Ceramides + Hyaluronic Acid. pH 5.5, sulphate-free. Soft, never squeaky.",price:399,mrp:499,tag:"Bestseller"},
+ {name:"Velvet Body Lotion",range:"Ritual 02 • Daily Ritual",desc:"5% Niacinamide + Shea. Fast-absorbing velvet lotion for Indian humidity.",price:499,mrp:649,tag:"New"},
+ {name:"Rose Ubtan Body Scrub",range:"Ritual 02 • Polish",desc:"Rose + Ubtan herbs + walnut shell. Gentle polish, 2x a week.",price:449,mrp:549,tag:"Ayurveda"},
+ {name:"Ceramide Body Butter",range:"Ritual 03 • Deep Repair",desc:"48hr moisture. 5 Ceramides + Squalane in a rich jar. For dry, flaky skin.",price:699,mrp:899,tag:"Premium"},
+ {name:"Kumkumadi Body Oil",range:"Ritual 03 • Ayurveda Edit",desc:"26 Ayurvedic herbs + saffron. Overnight glow oil. Non-greasy finish.",price:899,mrp:1199,tag:"Hero"},
+ {name:"Ritual Mini Kit (3×50ml)",range:"Travel • Gift",desc:"Wash + Lotion + Oil minis. Perfect first ritual or travel companion.",price:599,mrp:1247,tag:"Best Value"},
+];
+let bag=0;
+function renderProducts(){
+  document.getElementById('productGrid').innerHTML=products.map((p,i)=>`
+   <div class="card">
+     <div style="display:flex;justify-content:space-between;align-items:center"><span class="tag">${p.range}</span><span style="background:var(--cream2);padding:4px 10px;border-radius:999px;font-size:11px;font-weight:800">${p.tag}</span></div>
+     <div style="height:120px;border-radius:14px;margin:14px 0;background:linear-gradient(135deg, ${i%3==0?'#1B3A2F,#2A5A48':i%3==1?'#C9A86A,#E8D5A8':'#C17C5A,#E8B89A'});display:grid;place-items:center;color:#fff"><span style="font-family:Georgia,serif;font-size:36px;letter-spacing:.18em">V</span></div>
+     <h3>${p.name}</h3><p>${p.desc}</p>
+     <div class="price">₹${p.price} <s>₹${p.mrp}</s></div><div class="mini">Free shipping over ₹499 • ★ 4.9</div>
+     <button class="btn btn-forest add" onclick="addToBag('${p.name}')">Add to Bag — ₹${p.price}</button>
+   </div>`).join('');
+}
+function addToBag(name){bag++;document.getElementById('bagCount').textContent=bag;showToast(name+' added to bag ✓')}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg||'Added to bag ✓';t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200)}
+function subscribe(e){e.preventDefault();const em=document.getElementById('email').value;showToast('Welcome to Ritual Club, '+em+' — 15% code sent ✓');e.target.reset()}
+const rituals=[
+ {n:"01",t:"Cleanse — Ceramide Body Wash",d:"Massage onto wet skin for 60 seconds. pH 5.5, sulphate-free, leaves skin soft — never squeaky. Rinse. That's the Dove lesson: cleansing should moisturise."},
+ {n:"02",t:"Polish — Rose Ubtan Scrub (2x/week)",d:"On damp skin, massage in circles for 90 seconds. Rose + Ubtan herbs gently remove dead skin without micro-tears. Rinse, pat dry. Skin feels like silk."},
+ {n:"03",t:"Seal — Velvet Lotion or Kumkumadi Oil",d:"Within 3 minutes of shower, seal moisture in. Lotion for daily velvet softness, Oil at night for Ayurvedic glow. This is abhyanga, modernised."},
+];
+function setRitual(i,btn){document.querySelectorAll('.ritual-tabs button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.getElementById('ritualNum').textContent=rituals[i].n;document.getElementById('ritualTitle').textContent=rituals[i].t;document.getElementById('ritualText').textContent=rituals[i].d}
+renderProducts();
+</script>
+</body>
+</html>
